@@ -1,1 +1,1 @@
-# NextMCQ-SERVER
+# nextmcq-server
